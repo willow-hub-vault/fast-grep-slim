@@ -1,0 +1,1 @@
+Small Neovim helper module around floating terms.
