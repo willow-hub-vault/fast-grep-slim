@@ -1,0 +1,9 @@
+# willow-hub-vault/fast-grep-slim
+lazy-lock.json
+.DS_Store
+.cache/
+dist/
+.env.local
+.direnv/
+.vscode/
+tmp/
